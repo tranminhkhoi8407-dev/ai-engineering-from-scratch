@@ -59,26 +59,9 @@ Vector n-gram trong bài thực hành là bag-of-substrings để quan sát ph�
 
 ## Thực hành đã hoàn thành
 
-| Bài | Phần thực hành trong notebook | Output tiêu biểu |
-|---|---|---|
-| 01 | Tokenizer, luật stem, bảng lemma và POS toy trên ba câu | `ponies → poni` (stem), `ponies → pony` (lemma) |
-| 02 | Tạo vocabulary/BoW/TF-IDF, chuẩn hóa, cosine và xếp hạng ticket | Ticket refund bị trễ đứng đầu, cosine `0.738` |
-| 03 | Skip-gram pairs, negative sampling, huấn luyện NumPy và thử cửa sổ | `192` cặp; window `1/2/3` cho `10/18/24` cặp trong probe |
-| 04 | Đếm character n-gram và học/áp dụng BPE merges | `where–whereupon` cosine `0.530`; in segmentation cho từ mới |
-
-## Kết quả chạy
-
-- Cả bốn `code/main.py` gốc đều được chạy từ cell trong notebook và ghi `Exit code: 0`.
-- Tất cả code cell thực hành đều đã chạy và output được lưu trong notebook.
-- Bốn notebook không có cell lỗi sau lần chạy cuối.
-- Không chụp ảnh theo yêu cầu; người học có thể mở notebook và tự chụp các output cần đưa vào báo cáo nộp.
-
-## Cách mở lại
-
-Từ thư mục gốc repo, mở notebook đầu tiên bằng:
-
-```powershell
-.\.venv\Scripts\python.exe -m jupyter lab phases\05-nlp-foundations-to-advanced\01-text-processing\notebook\01-text-processing.ipynb
-```
-
-Trong Jupyter, chọn **Kernel → Restart Kernel and Run All Cells** để tự chạy lại từ đầu. Các notebook còn lại nằm trong thư mục `notebook/` của từng bài tương ứng.
+| Bài | Phần thực hành trong notebook                                      | Output tiêu biểu                                             |
+| --- | ------------------------------------------------------------------ | ------------------------------------------------------------ |
+| 01  | Tokenizer, luật stem, bảng lemma và POS toy trên ba câu            | `ponies → poni` (stem), `ponies → pony` (lemma)              |
+| 02  | Tạo vocabulary/BoW/TF-IDF, chuẩn hóa, cosine và xếp hạng ticket    | Ticket refund bị trễ đứng đầu, cosine `0.738`                |
+| 03  | Skip-gram pairs, negative sampling, huấn luyện NumPy và thử cửa sổ | `192` cặp; window `1/2/3` cho `10/18/24` cặp trong probe     |
+| 04  | Đếm character n-gram và học/áp dụng BPE merges                     | `where–whereupon` cosine `0.530`; in segmentation cho từ mới |
